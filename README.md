@@ -185,6 +185,7 @@ While packages are not technically specific to AOCH science, they are so essenti
 - [Common Metadata Repository](http://cmr.earthdata.nasa.gov/search) - Search API for NASA's remote-sensed earth science metadata
 - [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets.php?area=phys&sort=nameUp) – Popular hub for machine learning datasets, featuring "physical sciences" data on air quality, ozone level detection, greenhouse gas concentrations, aquatic toxicity, and more
 - [National Data Buoy Center](https://www.ndbc.noaa.gov/) - The premier source of meteorological and oceanographic measurements for the marine environment.
+- [EU C&I BESS Grid Reference](https://github.com/Linker-Technology-GmbH/eu-ci-bess-grid-reference) – Open MIT reference datasets for European commercial battery storage grid connection codes, electricity tariffs, and renewable integration limits
 
 | ▲ [Top](#awesome-open-atmospheric-ocean-and-climate-science) |
 | --- |
