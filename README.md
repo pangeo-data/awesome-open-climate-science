@@ -185,6 +185,7 @@ While packages are not technically specific to AOCH science, they are so essenti
 - [Common Metadata Repository](http://cmr.earthdata.nasa.gov/search) - Search API for NASA's remote-sensed earth science metadata
 - [UCI Machine Learning Repository](https://archive.ics.uci.edu/ml/datasets.php?area=phys&sort=nameUp) – Popular hub for machine learning datasets, featuring "physical sciences" data on air quality, ozone level detection, greenhouse gas concentrations, aquatic toxicity, and more
 - [National Data Buoy Center](https://www.ndbc.noaa.gov/) - The premier source of meteorological and oceanographic measurements for the marine environment.
+- [US Hard-Freeze & FEMA Flood Claims Dataset (WaterDamageRepair.Now)](https://huggingface.co/datasets/waterdamagerepair/us-water-damage-freeze-risk-2026) - CC BY 4.0 dataset joining NOAA 1991-2020 temperature normals (<32F, <20F, <10F, <0F), Census ACS housing age, BEA Regional Price Parities, and FEMA NFIP flood claims across 2,808 US cities ([Zenodo DOI](https://doi.org/10.5281/zenodo.24989384), [CSV & methodology](https://waterdamagerepair.now/frozen-pipes)).
 
 | ▲ [Top](#awesome-open-atmospheric-ocean-and-climate-science) |
 | --- |
